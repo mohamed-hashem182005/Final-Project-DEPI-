@@ -1,0 +1,15 @@
+MongoDB Connected
+ℹ️  No stale username_1 index found, nothing to fix
+Server running on port 5000
+2026-07-14T14:33:49.975Z | 127.0.0.1 | OPTIONS /api/events?search= | Status: 204 | 25ms
+2026-07-14T14:33:50.180Z | 127.0.0.1 | GET /api/events?search= | Status: 304 | 195ms
+2026-07-14T14:35:18.142Z | 127.0.0.1 | OPTIONS /api/auth/register | Status: 204 | 1ms
+[REGISTER OTP] jamm@gmail.com -> 661398
+OTP sent to jamm@gmail.com for account_verification
+2026-07-14T14:35:19.445Z | 127.0.0.1 | POST /api/auth/register | Status: 201 | 1295ms
+2026-07-14T14:37:49.673Z | 127.0.0.1 | OPTIONS /api/events?search= | Status: 204 | 1ms
+2026-07-14T14:37:49.791Z | 127.0.0.1 | GET /api/events?search= | Status: 304 | 111ms
+2026-07-14T14:39:16.858Z | 127.0.0.1 | OPTIONS /api/auth/register | Status: 204 | 0ms
+[REGISTER OTP] abohashem7823@gmail.com -> 728585
+OTP sent to abohashem7823@gmail.com for account_verification
+2026-07-14T14:39:17.991Z | 127.0.0.1 | POST /api/auth/register | Status: 201 | 1125ms
